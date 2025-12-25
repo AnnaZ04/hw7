@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+   <nav style="display: block; border:2px solid;  color: black;" >
+       <ul class="menu">
+         <li><a href="index.html">Головна сторінка</a></li>
+        <li><a href="2index.html">Робота з блоковими та інлайновими елементами</a></li>
+        <li><a href="3index.html">Нормалізація стилів</a></li>
+        <li><a href="4index.html">Скидання стилів</a></li>
+        <li><a href="css_characters.html">Вивчення CSS властивостей</a></li>
+        <li><a href="5floatindex.html">Практика з float</a></li>
+        <li><a href="5clearindex.html">Практика з clear</a></li>
+        <li><a href="6index.html">Експерименти з overflow</a></li>
+        <li><a href="7index.html">Позиціонування елементів</a></li>
+       </ul>
+    </nav>
+    <h1>Вивчення CSS властивостей</h1>
+<h2>Display:inline</h2>
+<div style ="display: inline;" class="inline">
+  <span>Перший приклад інлайнового дісплею</span>
+  <span>Другий приклад інлайнового дісплею</span>
+  <span>Третій приклад інлайнового дісплею</span>
+  </div>
+
+  <h2>Display:block</h2>
+  <div style="display: block;" class="block">
+  <div>Перший приклад блокового дісплею</div>
+  <div>Другий приклад блокового дісплею</div>
+  <div>Третій приклад блокового дісплею</div>
+  </div>
+
+  <h2>Display:flex</h2>
+  <div style="display: flex;" class="flex">
+  <div>Перший приклад звичайного флексу</div>
+  <div>Другий приклад звичайного флексу</div>
+  <div>Третій приклад звичайного флексу</div>
+  </div>
+
+  <div style="display: flex; justify-content: center; " class="flex_center">
+  <div>Перший приклад флексу у центрі</div>
+  <div>Другий приклад флексу у центрі</div>
+  <div>Третій приклад флексу у центрі</div>
+  </div>
+
+  <h2>Box-sizing</h2> 
+<h3>box-sizing: border-box</h3>
+  <div style="width: 400px;  border: 10px solid rebeccapurple; padding: 20px; box-sizing: border-box;">
+box-sizing: border-box; При цьому налаштуванні загальна ширина та висота елемента включають відступи та рамки. Це означає, що якщо ми встановлюємо елементу ширину 400px і додаємо рамку шириною 10px та відступ 20px, загальна ширина елемента залишиться 400px, а вміст відповідно зменшиться.
+  </div>
+  <h3>box-sizing: content-box</h3>
+  <div style="width: 400px; border: 10px solid rebeccapurple; padding: 20px; box-sizing: content-box;">
+box-sizing: content-box; Це значення є стандартним і означає, що ширина та висота елемента відносяться тільки до вмісту, не включаючи рамки та відступи. Так, якщо ми встановлюємо ширину елементу 400px, додаємо рамку 10px та відступ 20px, загальна ширина елемента становитиме 460px (400px вміст + 10px рамка з кожного боку + 20px відступ з кожного боку).
+</body>
+</html>

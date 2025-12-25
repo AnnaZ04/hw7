@@ -1,0 +1,31 @@
+.div_block{
+    background-color: lightblue;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+.span_inline{
+    background-color: yellow;
+}
+.description{
+    background-color: aquamarine;
+}
+
+.inline{
+    background-color: chocolate;
+}
+
+.block{
+    background-color: cornsilk;
+}
+
+.flex{
+    background-color: burlywood;
+}
+
+.flex_center{
+    background-color: darkseagreen;
+}
+
+.float::after{
+ clear: both;
+}
